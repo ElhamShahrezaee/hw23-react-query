@@ -1,0 +1,126 @@
+.app {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+}
+
+.app__title {
+  margin: 0 0 1.5rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.app__add {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.app__add-title {
+  margin: 0 0 1rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+/* User list */
+.user-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.user-list--loading,
+.user-list--error,
+.user-list--empty {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.user-list--error {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.user-list__item {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr 1fr;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9375rem;
+}
+
+.user-list__id {
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.user-list__name {
+  font-weight: 500;
+}
+
+.user-list__email {
+  color: #6b7280;
+}
+
+/* Add user form */
+.add-user {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.add-user__label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.add-user__input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+}
+
+.add-user__input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.add-user__submit {
+  align-self: start;
+  padding: 0.5rem 1.25rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.add-user__submit:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.add-user__submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.add-user__error {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #b91c1c;
+}
